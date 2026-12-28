@@ -16,3 +16,43 @@ dist/
 # 系统
 .DS_Store
 Thumbs.db
+
+# Java / Maven
+backend/target/
+*.class
+
+# Node.js / Vue
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+*.class
+
+# Node.js
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
